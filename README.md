@@ -17,10 +17,10 @@
 
 ## Resumo em uma tela
 
-- **O que é:** o site com os meus 8 projetos e estudos de caso, as competências em 6 frentes e a atividade de commits.
+- **O que é:** o site com os meus 9 projetos e estudos de caso, as competências em 6 frentes e a atividade de commits.
 - **O fundo:** um vídeo do Aquário Churaumi de Okinawa convertido em ASCII a cada quadro por um shader WebGL2. **Uma chamada de desenho por quadro**, célula de 5 px e rampa de 22 glifos.
 - **A rolagem:** a câmera do shader (zoom, paralaxe, reforço de bordas) é uma função pura de `model/`, do herói ao rodapé, e a rolagem continua livre.
-- **As provas:** 102 competências em 6 abas, cada uma ligada aos projetos que a provam; passar o mouse num projeto acende tudo o que ele prova.
+- **As provas:** 108 competências em 6 abas, cada uma ligada aos projetos que a provam; passar o mouse num projeto acende tudo o que ele prova.
 - **O rigor:** Feature-Sliced Design verificado pelo Steiger sem exceções, Zod 4 sem `eval` sob CSP estrita e axe-core com 0 violações em 3 larguras.
 - **Entrega extra:** um `.exe` portátil para Windows, com servidor HTTP próprio que responde `Range` com `206`.
 
@@ -31,7 +31,7 @@
 |                                                                                                       |                                                                                                   |
 | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | ![Palco de projetos com o cartão ativo em preto e a água-viva em ASCII](docs/readme/stage-v2.webp)    | ![Engenharia com as abas, a nuvem de competências e o palco vivo](docs/readme/engenharia-v2.webp) |
-| **Palco 2.5D:** mola própria, botões, seletor e arraste; a água-viva em ASCII vive só no cartão ativo | **Engenharia:** 6 abas e 102 competências; a competência em foco mostra a prova e os projetos     |
+| **Palco 2.5D:** mola própria, botões, seletor e arraste; a água-viva em ASCII vive só no cartão ativo | **Engenharia:** 6 abas e 108 competências; a competência em foco mostra a prova e os projetos     |
 | ![Atividade de commits sobre o aquário](docs/readme/atividade-v2.webp)                                |                                                                                                   |
 | **Atividade:** commits por dia em 53 semanas, gerados no build, sem chamar a API do GitHub            |                                                                                                   |
 
@@ -97,10 +97,10 @@ z.config({ jitless: true });
 | -------------------------------- | ---------------------------------------------------------------------- |
 | Testes                           | Vitest: 166                                                            |
 | Arquitetura                      | Steiger 0.10: 0 erros, 0 exceções                                      |
-| Bundle `boot`                    | 473,8 kB (149,7 kB gzip); 10 rotas pré-renderizadas com o CSS embutido |
+| Bundle `boot`                    | 477,5 kB (151,2 kB gzip); 11 rotas pré-renderizadas com o CSS embutido |
 | Desenho                          | 1 chamada por quadro no topo e no fim da página                        |
 | Qualidade em 360 / 768 / 1280 px | axe-core 0, CSP 0, console 0, rolagem horizontal 0                     |
-| Conteúdo                         | 8 projetos, 102 competências em 6 abas                                 |
+| Conteúdo                         | 9 projetos, 108 competências em 6 abas                                 |
 | Dependências                     | `npm audit`: 0                                                         |
 
 ## 4. O que não está provado
@@ -114,15 +114,16 @@ z.config({ jitless: true });
 
 ## Projetos exibidos
 
-| Projeto                | Estudo de caso                                                                                                  |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Kuro NERV              | [kuro-agentic-workflow-case-study](https://github.com/Gabriel-nux/kuro-agentic-workflow-case-study)             |
-| Kuro SaaS              | [kuro-core-case-study](https://github.com/Gabriel-nux/kuro-core-case-study)                                     |
-| Kuro Inventory Pricing | [kuro-inventory-pricing-vitrine](https://github.com/Gabriel-nux/kuro-inventory-pricing-vitrine)                 |
-| Kuro Tracker           | [kuro-tracker-showcase](https://github.com/Gabriel-nux/kuro-tracker-showcase)                                   |
-| Forno & Código         | [demo](https://gabriel-nux.github.io/Forno-e-C-digo/) · [código](https://github.com/Gabriel-nux/Forno-e-C-digo) |
-| Kuro Fighter           | [kuro-fighter-case-study](https://github.com/Gabriel-nux/kuro-fighter-case-study)                               |
-| Flappy Drone           | [flappy-drone-case-study](https://github.com/Gabriel-nux/flappy-drone-case-study)                               |
-| Kuro Context Engine    | [kuro-context-engine-showcase](https://github.com/Gabriel-nux/kuro-context-engine-showcase)                     |
+| Projeto                | Estudo de caso                                                                                                                                        |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kuro NERV              | [kuro-agentic-workflow-case-study](https://github.com/Gabriel-nux/kuro-agentic-workflow-case-study)                                                   |
+| Kuro SaaS              | [kuro-core-case-study](https://github.com/Gabriel-nux/kuro-core-case-study)                                                                           |
+| Kuro Inventory Pricing | [kuro-inventory-pricing-vitrine](https://github.com/Gabriel-nux/kuro-inventory-pricing-vitrine)                                                       |
+| Kuro Tracker           | [kuro-tracker-showcase](https://github.com/Gabriel-nux/kuro-tracker-showcase)                                                                         |
+| Forno & Código         | [demo](https://gabriel-nux.github.io/Forno-e-C-digo/) · [código](https://github.com/Gabriel-nux/Forno-e-C-digo)                                       |
+| Kuro Fighter           | [kuro-fighter-case-study](https://github.com/Gabriel-nux/kuro-fighter-case-study)                                                                     |
+| Flappy Drone           | [flappy-drone-case-study](https://github.com/Gabriel-nux/flappy-drone-case-study)                                                                     |
+| Kuro Context Engine    | [kuro-context-engine-showcase](https://github.com/Gabriel-nux/kuro-context-engine-showcase)                                                           |
+| Kart Lap Timer         | [kart-lap-timer-showcase](https://github.com/Gabriel-nux/kart-lap-timer-showcase) · [ao vivo](https://gabriel-nux.github.io/kart-lap-timer-showcase/) |
 
 berlofaspike@gmail.com · [LinkedIn](https://www.linkedin.com/in/gabriel-berlofa-b65a31431/) · [GitHub](https://github.com/Gabriel-nux)
