@@ -20,7 +20,7 @@
 - **O que é:** o site com os meus 10 projetos e estudos de caso, as competências em 6 frentes e a atividade real do GitHub, consultada ao vivo num endpoint serverless.
 - **O fundo:** um vídeo do Aquário Churaumi de Okinawa convertido em ASCII a cada quadro por um shader WebGL2. **Uma chamada de desenho por quadro**, célula de 5 px e rampa de 22 glifos.
 - **A rolagem:** a câmera do shader (zoom, paralaxe, reforço de bordas) é uma função pura de `model/`, do herói ao rodapé, e a rolagem continua livre.
-- **As provas:** 110 competências em 6 abas, cada uma ligada aos projetos que a provam; passar o mouse num projeto acende tudo o que ele prova.
+- **As provas:** 113 competências em 6 abas, cada uma ligada aos projetos que a provam; passar o mouse num projeto acende tudo o que ele prova.
 - **O rigor:** Feature-Sliced Design verificado pelo Steiger sem exceções, Zod 4 sem `eval` sob CSP estrita e axe-core com 0 violações em 3 larguras.
 - **Entrega extra:** um `.exe` portátil para Windows, com servidor HTTP próprio que responde `Range` com `206`.
 
@@ -31,7 +31,7 @@
 |                                                                                                       |                                                                                                   |
 | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | ![Palco de projetos com o cartão ativo em preto e a água-viva em ASCII](docs/readme/stage-v2.webp)    | ![Engenharia com as abas, a nuvem de competências e o palco vivo](docs/readme/engenharia-v2.webp) |
-| **Palco 2.5D:** mola própria, botões, seletor e arraste; a água-viva em ASCII vive só no cartão ativo | **Engenharia:** 6 abas e 110 competências; a competência em foco mostra a prova e os projetos     |
+| **Palco 2.5D:** mola própria, botões, seletor e arraste; a água-viva em ASCII vive só no cartão ativo | **Engenharia:** 6 abas e 113 competências; a competência em foco mostra a prova e os projetos     |
 | ![Atividade do GitHub sobre o aquário](docs/readme/atividade-v2.webp)                                 |                                                                                                   |
 | **Atividade:** contribuições por dia no último ano, ao vivo via endpoint serverless (só contagens)    |                                                                                                   |
 
@@ -100,7 +100,7 @@ z.config({ jitless: true });
 | Bundle `boot`                    | 477,5 kB (151,2 kB gzip); 11 rotas pré-renderizadas com o CSS embutido |
 | Desenho                          | 1 chamada por quadro no topo e no fim da página                        |
 | Qualidade em 360 / 768 / 1280 px | axe-core 0, CSP 0, console 0, rolagem horizontal 0                     |
-| Conteúdo                         | 10 projetos, 110 competências em 6 abas                                |
+| Conteúdo                         | 10 projetos, 113 competências em 6 abas                                |
 | Dependências                     | `npm audit`: 0                                                         |
 
 ## 4. O que não está provado
