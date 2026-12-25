@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript_strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/WebGL2-1_draw_call-0B1018?style=for-the-badge)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-225_testes-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-360_testes-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![FSD](https://img.shields.io/badge/Steiger_0.10-0_exce%C3%A7%C3%B5es-0B1018?style=for-the-badge)
 
 ![Primeira tela: o aquário de Okinawa em ASCII com o tubarão-baleia à direita](docs/readme/hero-v2.webp)
@@ -17,7 +17,7 @@
 
 ## Resumo em uma tela
 
-- **O que é:** o site com os meus 10 projetos e estudos de caso, as competências em 7 frentes e a atividade real do GitHub, consultada ao vivo num endpoint serverless.
+- **O que é:** o site com os meus 11 projetos e estudos de caso, as competências em 7 frentes e a atividade real do GitHub, consultada ao vivo num endpoint serverless.
 - **O fundo:** um vídeo do Aquário Churaumi de Okinawa convertido em ASCII a cada quadro por um shader WebGL2. **Uma chamada de desenho por quadro**, célula de 5 px e rampa de 22 glifos.
 - **A rolagem:** a câmera do shader (zoom, paralaxe, reforço de bordas) é uma função pura de `model/`, do herói ao rodapé, e a rolagem continua livre.
 - **As provas:** 126 competências em 7 abas, cada uma ligada aos projetos que a provam; passar o mouse num projeto acende tudo o que ele prova.
@@ -95,12 +95,12 @@ z.config({ jitless: true });
 
 |                                  |                                                                        |
 | -------------------------------- | ---------------------------------------------------------------------- |
-| Testes                           | Vitest: 225                                                            |
+| Testes                           | Vitest: 360                                                            |
 | Arquitetura                      | Steiger 0.10: 0 erros, 0 exceções                                      |
 | Bundle `boot`                    | 490,8 kB (156,1 kB gzip); 12 rotas pré-renderizadas com o CSS embutido |
 | Desenho                          | 1 chamada por quadro no topo e no fim da página                        |
 | Qualidade em 360 / 768 / 1280 px | axe-core 0, CSP 0, console 0, rolagem horizontal 0                     |
-| Conteúdo                         | 10 projetos, 126 competências em 7 abas                                |
+| Conteúdo                         | 11 projetos, 126 competências em 7 abas                                |
 | Dependências                     | `npm audit`: 0                                                         |
 
 ## 4. O que não está provado
