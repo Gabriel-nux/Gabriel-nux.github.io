@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript_strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/WebGL2-1_draw_call-0B1018?style=for-the-badge)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-396_testes-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-455_testes-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![FSD](https://img.shields.io/badge/Steiger_0.10-0_exce%C3%A7%C3%B5es-0B1018?style=for-the-badge)
 
 ![Primeira tela: o aquário de Okinawa em ASCII com o tubarão-baleia à direita](docs/readme/hero-v2.webp)
@@ -95,9 +95,9 @@ z.config({ jitless: true });
 
 |                                  |                                                                        |
 | -------------------------------- | ---------------------------------------------------------------------- |
-| Testes                           | Vitest: 396                                                            |
+| Testes                           | Vitest: 455                                                            |
 | Arquitetura                      | Steiger 0.10: 0 erros, 0 exceções                                      |
-| Bundle `boot`                    | 495,9 kB (158,1 kB gzip); 12 rotas pré-renderizadas com o CSS embutido |
+| Bundle `boot`                    | 496,3 kB (158,2 kB gzip); 12 rotas pré-renderizadas com o CSS embutido |
 | Desenho                          | 1 chamada por quadro no topo e no fim da página                        |
 | Qualidade em 360 / 768 / 1280 px | axe-core 0, CSP 0, console 0, rolagem horizontal 0                     |
 | Conteúdo                         | 11 projetos, 126 competências em 7 abas                                |
