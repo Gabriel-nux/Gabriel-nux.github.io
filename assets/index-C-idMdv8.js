@@ -1,0 +1,1 @@
+import{t as e}from"./portfolio-fonte-CmIooYjD.js";e();
